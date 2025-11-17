@@ -1,0 +1,153 @@
+/* === Page Header === */
+.contact-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.contact-header h2 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    /* Gradient text */
+    background: linear-gradient(90deg,
+            var(--primary-color),
+            var(--secondary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+}
+
+.contact-header p {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* === Main Content Layout === */
+.contact-content-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    /* Left column 1 part, right 1.5 parts */
+    gap: 50px;
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: var(--bg-dark-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+    padding: 40px;
+}
+
+/* === Left Side: Contact Info === */
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.contact-info h3 {
+    font-size: 1.8rem;
+    color: var(--text-light);
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    color: var(--text-secondary);
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    margin-bottom: 15px;
+}
+
+.info-item svg {
+    /* Icon style */
+    font-size: 1.3rem;
+    color: var(--primary-color);
+}
+
+/* === Right Side: Contact Form === */
+.contact-form {
+    width: 100%;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    background-color: var(--bg-dark-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    color: var(--text-light);
+    font-family: var(--font-main);
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 10px rgba(10, 243, 221, 0.3);
+}
+
+.form-group textarea {
+    resize: vertical;
+    /* Allow vertical resize only */
+}
+
+/* Make sure button is 100% width */
+.contact-form .cta-button {
+    width: 100%;
+    font-size: 1.1rem;
+}
+
+/* Style for the status message */
+.status-message {
+    text-align: center;
+    margin-top: 15px;
+    color: var(--primary-color);
+    font-weight: 500;
+}
+
+/* --- Responsive for Contact Page --- */
+@media screen and (max-width: 960px) {
+    .contact-content-wrapper {
+        /* Stack columns on top of each other */
+        grid-template-columns: 1fr;
+        padding: 30px;
+    }
+
+    .contact-info {
+        text-align: center;
+    }
+
+    .info-item {
+        justify-content: center;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .contact-header h2 {
+        font-size: 2.5rem;
+    }
+}

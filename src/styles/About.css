@@ -1,0 +1,197 @@
+/* Custom container for this page */
+.about-section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 100px 5%;
+}
+
+.section-heading {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 50px;
+    color: var(--text-light);
+}
+
+/* === 1. Header Section === */
+.about-header {
+    text-align: center;
+    margin-bottom: 100px;
+}
+
+.about-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    /* Using the same gradient style */
+    background: linear-gradient(90deg,
+            var(--primary-color),
+            var(--secondary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 20px;
+}
+
+.about-subtitle {
+    font-size: 1.3rem;
+    color: var(--text-secondary);
+    line-height: 1.7;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* === 2. Values Section === */
+.values-section {
+    margin-bottom: 100px;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.value-card {
+    background: var(--bg-dark-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.value-icon {
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.value-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.value-card p {
+    color: var(--text-secondary);
+}
+
+/* === 3. Tech Stack Section === */
+.tech-stack-section {
+    margin-bottom: 100px;
+}
+
+.tech-stack-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 30px;
+    justify-items: center;
+}
+
+.tech-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    font-size: 4rem;
+    color: var(--text-secondary);
+    transition: all 0.3s ease;
+}
+
+.tech-icon p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.tech-icon:hover {
+    color: var(--primary-color);
+    transform: scale(1.1);
+}
+
+.tech-icon:hover p {
+    color: var(--primary-color);
+}
+
+
+/* === 4. Process Section === */
+.process-section {
+    margin-bottom: 100px;
+}
+
+.process-timeline {
+    position: relative;
+    max-width: 600px;
+    margin: 0 auto;
+    /* This is the vertical line */
+    border-left: 3px solid var(--primary-color);
+    padding: 20px 0 20px 40px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 40px;
+}
+
+/* This is the circle on the line */
+.timeline-dot {
+    position: absolute;
+    left: -49px;
+    /* (40px padding + 3px border) / 2 - circle radius */
+    top: 5px;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: var(--primary-color);
+    border: 3px solid var(--bg-dark-primary);
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-content h3 {
+    font-size: 1.5rem;
+    color: var(--text-light);
+    margin-bottom: 5px;
+}
+
+.timeline-content p {
+    color: var(--text-secondary);
+}
+
+/* --- Responsive Styles for About Page --- */
+@media screen and (max-width: 768px) {
+    .about-title {
+        font-size: 2.5rem;
+    }
+
+    .about-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .section-heading {
+        font-size: 2rem;
+    }
+
+    .tech-stack-grid {
+        grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+        gap: 20px;
+    }
+
+    .tech-icon {
+        font-size: 3rem;
+    }
+
+    .process-timeline {
+        padding-left: 30px;
+    }
+
+    .timeline-dot {
+        left: -39px;
+    }
+}

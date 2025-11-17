@@ -1,0 +1,101 @@
+/* :root defines variables we can reuse everywhere */
+:root {
+    --primary-color: #0afddd;
+        /* CORRECTED */
+    --secondary-color: #7f00ff;
+    /* A vibrant purple */
+    --bg-dark-primary: #050818;
+    /* A very dark blue/black */
+    --bg-dark-secondary: #0a2c4b;
+    /* A slightly lighter dark blue */
+    --text-light: #eaebfc;
+    --text-secondary: #adbbca;
+    --font-main: 'Poppins', sans-serif;
+    --glass-bg: rgba(10, 31, 221, 0.1);
+    /* For our glassmorphic navbar */
+    --border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-dark-primary);
+        color: var(--text-light);
+        font-family: var(--font-main);
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    /* Prevents horizontal scroll */
+}
+
+/* A helper class we'll use for sections */
+.section-container {
+    padding: 100px 8%;
+    min-height: 100vh;
+    /* Make sections fill the screen */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Global styles for links */
+a {
+    color: var(--text-light);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--primary-color);
+}
+
+/* Global styles for buttons */
+.cta-button {
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+    color: var(--text-light);
+    border: none;
+    padding: 12px 24px;
+    font-family: var(--font-main);
+    font-weight: 600;
+    font-size: 1rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(127, 0, 255, 0.3);
+}
+
+.cta-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(10, 243, 221, 0.4);
+}
+
+/* === Responsive Styles === */
+
+/* For Tablets */
+@media screen and (max-width: 960px) {
+    .section-container {
+        padding: 80px 5%;
+        /* Reduce padding */
+    }
+}
+
+/* For Mobile Phones */
+@media screen and (max-width: 768px) {
+    .section-container {
+        padding: 60px 5%;
+    }
+
+    .cta-button {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+}

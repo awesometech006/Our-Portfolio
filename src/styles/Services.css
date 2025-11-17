@@ -1,0 +1,128 @@
+/* === Page Header Styling === */
+.services-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.services-header h2 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    /* Adding the same gradient as the hero for consistency */
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+}
+
+.services-header p {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* === Grid Layout === */
+.services-grid {
+    display: grid;
+    /* This makes the grid responsive: 
+     It creates as many 300px columns as can fit.
+     '1fr' means the columns will grow to fill extra space.
+  */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* === 3D Flip Card: The Magic === */
+
+/* 1. The main container (sets the "3D space") */
+.service-card {
+    background-color: transparent;
+    height: 350px;
+    perspective: 1000px;
+    /* This is the "camera" distance */
+    cursor: pointer;
+}
+
+/* 2. The inner container (this is what flips) */
+.service-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.7s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+    /* Ease + bounce */
+    transform-style: preserve-3d;
+    /* Makes it 3D */
+}
+
+/* 3. The FLIP animation on hover */
+.service-card:hover .service-card-inner {
+    transform: rotateY(180deg);
+}
+
+/* 4. The front and back "faces" of the card */
+.card-front,
+.card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden;
+    /* Hides the back of the card */
+    backface-visibility: hidden;
+
+    /* Styling */
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+    background: var(--bg-dark-secondary);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* 5. Styling the Front Face */
+.card-front {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.card-icon {
+    font-size: 4rem;
+    /* Makes the imported icon large */
+    color: var(--primary-color);
+}
+
+.card-front h3 {
+    font-size: 1.5rem;
+    color: var(--text-light);
+}
+
+/* 6. Styling the Back Face */
+.card-back {
+    /* It must start rotated 180deg (facing away) */
+    transform: rotateY(180deg);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    text-align: center;
+}
+
+.card-back h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: var(--primary-color);
+}
+
+.card-back p {
+    font-size: 1rem;
+    color: var(--text-secondary);
+}
+.card-front-h1{
+    text-align: center;
+}

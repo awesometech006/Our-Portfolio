@@ -1,0 +1,102 @@
+.hero-section {
+    /* Uses the .section-container styles from global.css */
+    /* We align the text to the start (left) */
+    justify-content: center;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    /* For the scroll indicator */
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: var(--primary-color);
+    letter-spacing: 1px;
+}
+
+.hero-title {
+    font-size: 5.5rem;
+    /* Massive text! */
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -2px;
+}
+
+/* This is for the "Future-Proof" text */
+.hero-title.highlight {
+    /* 1. The gradient background */
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+
+    /* 2. The (critical) webkit-prefixed lines for clipping */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    /* 3. The standard lines for clipping */
+    background-clip: text;
+    color: transparent;
+}
+
+.hero-description {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    max-width: 600px;
+    margin: 20px 0 30px;
+}
+
+.scroll-down-indicator {
+    position: absolute;
+    bottom: 40px;
+    left: 0;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+/* === Responsive Styles === */
+
+/* For Tablets */
+@media screen and (max-width: 960px) {
+    .hero-title {
+        font-size: 4.5rem;
+        /* Shrink the giant text */
+        letter-spacing: -1px;
+    }
+
+    .hero-description {
+        font-size: 1.1rem;
+    }
+}
+
+/* For Mobile Phones */
+@media screen and (max-width: 768px) {
+    .hero-section {
+        align-items: center;
+        /* Center-align text on mobile */
+        text-align: center;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .hero-title {
+        font-size: 2.8rem;
+        /* Shrink it way down */
+        line-height: 1.2;
+    }
+
+    .hero-description {
+        font-size: 1rem;
+        max-width: 100%;
+    }
+
+    .scroll-down-indicator {
+        /* Hide the scroll indicator on mobile, it gets in the way */
+        display: none;
+    }
+}
