@@ -1,50 +1,56 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import '../styles/Portfolio.css'; // We'll create this next
+import Portfolio1 from '../assets/Portfolio-1.png'; // Import Marketing image
+import Portfolio2 from '../assets/Portfolio2.png'; // Import Marketing image
+import Portfolio3 from '../assets/Portfolio3.png'; // Import Marketing image
+import Portfolio4 from '../assets/Portfolio4.png'; // Import Marketing image
+import Portfolio5 from '../assets/Portfolio5.png'; // Import Marketing image
+import Portfolio6 from '../assets/Portfolio6.png'; // Import Marketing image
 
 // --- Our Dummy Project Data ---
-// Later, this array will be fetched from your MongoDB database!
+// Later, this array will be fetched from your MongoDB database! 
 const projectsData = [
     {
         id: 1,
         title: 'E-Commerce Platform',
         category: 'Web App',
-        image: 'https://via.placeholder.com/400x300.png?text=E-Commerce+Site',
+        image: Portfolio1,
         description: 'A full-stack e-commerce solution with payment integration.',
     },
     {
         id: 2,
         title: 'Fitness Tracker App',
         category: 'Mobile App',
-        image: 'https://via.placeholder.com/400x300.png?text=Fitness+App',
+        image: Portfolio2,
         description: 'A native mobile app for tracking workouts and nutrition.',
     },
     {
         id: 3,
         title: 'SaaS Dashboard',
         category: 'Web App',
-        image: 'https://via.placeholder.com/400x300.png?text=SaaS+Dashboard',
+        image: Portfolio3,
         description: 'A complex data visualization dashboard for a SaaS product.',
     },
     {
         id: 4,
         title: 'Company Landing Page',
         category: 'UI/UX',
-        image: 'https://via.placeholder.com/400x300.png?text=Landing+Page',
+        image: Portfolio4,
         description: 'A modern, responsive landing page with a focus on design.',
     },
     {
         id: 5,
         title: 'AI Chatbot',
         category: 'Web App',
-        image: 'https://via.placeholder.com/400x300.png?text=AI+Chatbot',
+        image: Portfolio5,
         description: 'A machine learning-powered chatbot integration.',
     },
     {
         id: 6,
         title: 'Social Media App',
         category: 'Mobile App',
-        image: 'https://via.placeholder.com/400x300.png?text=Social+App',
+        image: Portfolio6,
         description: 'A cross-platform social media application.',
     },
 ];

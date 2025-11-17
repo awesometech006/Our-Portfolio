@@ -86,7 +86,7 @@ function Contact() {
                     </p>
                     <div className="info-item">
                         <FaEnvelope />
-                        <span>hello@awesometech.com</span>
+                        <span>awesometech006@gmail.com</span>
                     </div>
                     <div className="info-item">
                         <FaMapMarkerAlt />

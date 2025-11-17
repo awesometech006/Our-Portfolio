@@ -1,3 +1,4 @@
+/* === SECTION 1: HERO STYLES (Restored) === */
 .hero-section {
     /* Uses the .section-container styles from global.css */
     /* We align the text to the start (left) */
@@ -26,14 +27,12 @@
 
 /* This is for the "Future-Proof" text */
 .hero-title.highlight {
-    /* 1. The gradient background */
-    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
-
-    /* 2. The (critical) webkit-prefixed lines for clipping */
+    /* Create a text gradient */
+    background: linear-gradient(90deg,
+            var(--primary-color),
+            var(--secondary-color));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-
-    /* 3. The standard lines for clipping */
     background-clip: text;
     color: transparent;
 }
@@ -57,9 +56,7 @@
     gap: 8px;
 }
 
-/* === Responsive Styles === */
-
-/* For Tablets */
+/* === Responsive Styles for Hero (Restored) === */
 @media screen and (max-width: 960px) {
     .hero-title {
         font-size: 4.5rem;
@@ -72,7 +69,6 @@
     }
 }
 
-/* For Mobile Phones */
 @media screen and (max-width: 768px) {
     .hero-section {
         align-items: center;
@@ -98,5 +94,267 @@
     .scroll-down-indicator {
         /* Hide the scroll indicator on mobile, it gets in the way */
         display: none;
+    }
+}
+
+/* === NEW SECTIONS START HERE (From previous step) === */
+
+/* === Reusable New Section Styles === */
+.section-heading {
+    font-size: 3rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 20px;
+    /* Gradient text */
+    background: linear-gradient(90deg,
+            var(--primary-color),
+            var(--secondary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+}
+
+.section-subheading {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 50px auto;
+}
+
+.home-section-button {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* === Section 2: Featured Projects === */
+.home-projects-section {
+    padding: 100px 8%;
+    background-color: var(--bg-dark-primary);
+    /* Same as body */
+}
+
+.home-projects-grid {
+    display: grid;
+    /* UPDATED: This now creates a 2-col grid on desktop and 1-col on mobile */
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.home-project-card {
+    background-color: var(--bg-dark-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.home-project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.home-project-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.home-project-content {
+    padding: 25px;
+}
+
+.home-project-content h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: var(--text-light);
+}
+
+.home-project-content p {
+    color: var(--text-secondary);
+    margin-bottom: 20px;
+}
+
+.project-link {
+    font-weight: 600;
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.project-link:hover {
+    color: var(--text-light);
+    gap: 12px;
+}
+
+/* === Section 3: Core Services === */
+.home-services-section {
+    padding: 100px 8%;
+    background-color: var(--bg-dark-secondary);
+    /* Different bg for contrast */
+}
+
+.home-services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.home-service-card {
+    background: var(--bg-dark-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.home-service-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--primary-color);
+}
+
+.home-service-icon {
+    font-size: 3.5rem;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.home-service-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.home-service-card p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* === Section 4: Testimonials === */
+.home-testimonials-section {
+    padding: 100px 8%;
+    background-color: var(--bg-dark-primary);
+}
+
+.home-testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.home-testimonial-card {
+    background: var(--bg-dark-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+    padding: 40px;
+    position: relative;
+}
+
+.quote-icon {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    opacity: 0.3;
+}
+
+.quote-text {
+    font-size: 1.2rem;
+    font-style: italic;
+    color: var(--text-light);
+    line-height: 1.7;
+    margin-bottom: 25px;
+    padding-left: 10px;
+}
+
+.quote-author {
+    padding-top: 20px;
+    border-top: 1px solid var(--border-color);
+}
+
+.quote-author h4 {
+    font-size: 1.1rem;
+    color: var(--text-light);
+}
+
+.quote-author p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+}
+
+.quote-author .stars {
+    color: #f39c12;
+    /* A gold color */
+}
+
+/* === Section 5: Final CTA === */
+.home-cta-section {
+    padding: 100px 8%;
+    background: linear-gradient(180deg,
+            var(--bg-dark-primary),
+            var(--bg-dark-secondary)),
+        url('https://example.com/tech-background.jpg');
+    /* Optional bg image */
+    background-color: var(--bg-dark-secondary);
+    text-align: center;
+}
+
+.cta-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: var(--text-light);
+}
+
+.cta-subtitle {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    max-width: 500px;
+    margin: 0 auto 30px auto;
+}
+
+/* === Responsive for New Sections === */
+@media screen and (max-max-width: 960px) {
+    .section-heading {
+        font-size: 2.5rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .section-heading {
+        font-size: 2.2rem;
+    }
+
+    .section-subheading {
+        font-size: 1rem;
+    }
+
+    /* Fix for 4-card grid on mobile */
+    .home-projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cta-title {
+        font-size: 2rem;
     }
 }
