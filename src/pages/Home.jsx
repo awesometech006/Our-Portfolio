@@ -157,9 +157,14 @@ function Home() {
                                 A full-stack MERN website built for Lohith's helmet cleaning
                                 service.
                             </p>
-                            <Link to="/portfolio" className="project-link">
+                            <a
+                                href="https://www.hygrow.in/"
+                                className="project-link"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
                                 View Case Study <FaArrowRight />
-                            </Link>
+                            </a>
                         </div>
                     </motion.div>
                     {/* Project 3: Clinton (Shopify) */}
@@ -174,9 +179,14 @@ function Home() {
                                 An e-commerce website for eco-friendly straws, built on the
                                 Shopify platform.
                             </p>
-                            <Link to="/portfolio" className="project-link">
+                            <a
+                                href="https://ecobiteshop.in/"
+                                className="project-link"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
                                 View Case Study <FaArrowRight />
-                            </Link>
+                            </a>
                         </div>
                     </motion.div>
                     {/* Project 4: Lohith (Shopify) */}
@@ -188,11 +198,17 @@ function Home() {
                         <div className="home-project-content">
                             <h3>E-Commerce Bag Store (Shopify)</h3>
                             <p>
-                                A Shopify-powered e-commerce store for Lohith's bag business.
+                                A Shopify-powered e-commerce store for Lohit's bag business.
                             </p>
-                            <Link to="/portfolio" className="project-link">
+                            <a
+                                href="https://aflu.in/"
+                                className="project-link"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
                                 View Case Study <FaArrowRight />
-                            </Link>
+                            </a>
+
                         </div>
                     </motion.div>
                 </div>
